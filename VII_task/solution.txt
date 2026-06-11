@@ -1,0 +1,69 @@
+# This is your solution file.
+# Analyze each history and replace <type> with the appropriate register type.
+# Run `./gradlew build` to check your assignment.
+# See README.md for details.
+
+ITMO-MPP/register-type-prostoPANDA # Your repository (DO NOT EDIT)
+
+# History 1
+linearizable # :TODO: REPLACE WITH ONE OF: linearizable, regular, safe, unsafe
+P: ----------------------[    W(1)   ]---------------
+Q: ------------[    W(2)    ]---[    W(0)    ]-------
+R: ------------------[   R:0   ]----[      R:1     ]-
+
+# History 2
+regular # :TODO: REPLACE WITH ONE OF: linearizable, regular, safe, unsafe
+P: ----------[        W(1)        ]--------[  R:1 ]--
+Q: ------[    R:1    ]----------[   R:0  ]-----------
+R: --[      W(0)      ]---[       R:1       ]--------
+
+# History 3
+unsafe # :TODO: REPLACE WITH ONE OF: linearizable, regular, safe, unsafe
+P: -------[         R:0        ]---------------------
+Q: ---------[      R:2     ]------[ W(2) ]-----------
+R: -----[  R:1 ]--------------[  R:0  ]-----[ W(1) ]-
+
+# History 4
+safe # :TODO: REPLACE WITH ONE OF: linearizable, regular, safe, unsafe
+P: -------------[  R:1 ]-----------------------------
+Q: -----------------[   R:2   ]----------------------
+R: ----------[       W(2)      ]--------[ W(0) ]-----
+S: ---------[      W(2)     ]------------------------
+
+# History 5
+unsafe # :TODO: REPLACE WITH ONE OF: linearizable, regular, safe, unsafe
+P: ---------[    W(0)    ]--[  R:1 ]-----------------
+Q: -----------------[       R:1       ]-[ W(2) ]-----
+R: ---------------------------[        R:0       ]---
+
+# History 6
+regular # :TODO: REPLACE WITH ONE OF: linearizable, regular, safe, unsafe
+P: -----------[         W(1)        ]-[  R:0 ]-------
+Q: ---[    W(0)    ]-----------[   R:1   ]-----------
+R: --------------[     W(1)     ]--------------------
+
+# History 7
+regular # :TODO: REPLACE WITH ONE OF: linearizable, regular, safe, unsafe
+P: ----------[ W(1) ]-[      R:2     ]---[   R:1  ]--
+Q: ---------------[    R:2    ]-[  R:1  ]------------
+R: -------[      W(2)     ]--------------------------
+
+# History 8
+linearizable # :TODO: REPLACE WITH ONE OF: linearizable, regular, safe, unsafe
+P: ------------------[    W(2)    ]------------------
+Q: --------------[     R:0    ]----------------------
+R: -------------------[       R:0      ]---[  W(1) ]-
+S: ----[         R:2         ]-----------------------
+
+# History 9
+unsafe # :TODO: REPLACE WITH ONE OF: linearizable, regular, safe, unsafe
+P: -----------[   W(1)   ]---[   R:2   ]--[ W(2) ]---
+Q: ---------[   R:0   ]------------------------------
+R: -----[       W(1)       ]-------------------------
+S: -------------------------[    R:1    ]------------
+
+# History 10
+safe # :TODO: REPLACE WITH ONE OF: linearizable, regular, safe, unsafe
+P: --------------------[  W(0)  ]-[     R:1    ]-----
+Q: -----------------------[    W(2)   ]-[   R:0   ]--
+R: -------------[         R:0        ]---------------
